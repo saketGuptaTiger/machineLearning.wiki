@@ -7,7 +7,6 @@ Data of teams from year 2013 to 2015 before world cup started was taken. With fa
 The data of almost only 1.5 years was taken because the squad to play for world cup does not change much so close to the world cup.
 Average of these data was taken, so every team had an average value of all the above features.
 Now the algorithms are fed with the group matches data of the world cup and are tested to predict the matches like quarter finals, semi finals and final.
-Giving successful prediction from 65% to 100%.
 
 Also data is preprocessed for
 Batting run rate(runs scored per overs)- Bowling Economy Rate(runs conceded in previous x games/over bowled)
