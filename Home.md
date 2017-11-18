@@ -13,7 +13,7 @@ Batting run rate(runs scored per overs)- Bowling Economy Rate(runs conceded in p
 Batting Average(runs per wicket lost)- Bowling Average(runs conceded by wickets taken)
 Batting Wicket Rate(wickets lost/balls batted)- Bowling Strike rate(wickets taken/ balls bowled)
 batting runrate* batting average - bowling economy rate *bowling average for every match
-and hence we can also predict who is going to win the match after the 1st innings has happened and 2nd innings is underway. More we move into the 2nd innings the more correct are the percentages of predictions of the winners .
+and hence we can also predict who is going to win the match after the 1st innings has happened and 2nd innings is underway. More the game progresses into the 2nd innings the more correct are the percentages of predictions of the winners .
 
 
 
